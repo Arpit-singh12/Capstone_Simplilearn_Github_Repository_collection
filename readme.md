@@ -6,4 +6,4 @@
 [Ayesha Afrin](https://github.com/AyeshaAfrin123/NetPulse)
 [Suman_Kalyan](https://github.com/sumasaho/Capstone-Project_Suman)
 [Pranati Sahoo](https://github.com/pransahocisco/Netpluse1)
-
+[Jagadeesh Kudikala](https://github.com/jagadeesh0015/simplilear_capstone_project)
